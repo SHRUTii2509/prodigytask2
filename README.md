@@ -1,5 +1,6 @@
 # prodigytask2
-![Uploading image.png…]()
+https://github.com/SHRUTii2509/prodigytask2/blob/main/Task_2.png?raw=true![Uploading image.png…]()
+
 
 
 ## Introduction
